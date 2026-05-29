@@ -1,0 +1,8 @@
+.wokwi/
+.wokwigw/
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.claude
+.code-review-graph
